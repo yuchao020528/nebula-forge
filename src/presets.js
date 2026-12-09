@@ -1,0 +1,107 @@
+/**
+ * Shared presets and data contracts for NebulaForge.
+ * Pure ES2022 module (zero external dependencies).
+ */
+
+export const SYNTH_MOODS = [
+  { id: 'cosmic-pulse', label: '深空脉动 · 96 BPM' },
+  { id: 'cyber-arp', label: '赛博琶音 · 124 BPM' },
+  { id: 'ambient-drift', label: '量子漂移 · 76 BPM' },
+];
+
+export const PRESETS = {
+  'event-horizon': {
+    id: 'event-horizon',
+    name: '黑洞视界',
+    subtitle: '强引力吸积盘 · 深空低频脉动',
+    mood: 'cosmic-pulse',
+    params: {
+      particleCount: 82000,
+      turbulence: 1.05,
+      noiseScale: 0.65,
+      gravity: 2.15,
+      vortexSpin: 2.35,
+      audioReactivity: 1.55,
+      particleSize: 1.4,
+      bloomStrength: 1.45,
+      bloomRadius: 1.0,
+      bloomThreshold: 0.16,
+      primaryColor: '#ff7b29',
+      secondaryColor: '#6332ff',
+      accentColor: '#fff2b8',
+      damping: 0.962,
+      autoOrbit: true,
+    },
+  },
+  'cyber-ocean': {
+    id: 'cyber-ocean',
+    name: '赛博频谱海',
+    subtitle: '霓虹旋度波阵 · 电子琶音律动',
+    mood: 'cyber-arp',
+    params: {
+      particleCount: 85000,
+      turbulence: 1.85,
+      noiseScale: 1.15,
+      gravity: 0.85,
+      vortexSpin: 1.25,
+      audioReactivity: 1.9,
+      particleSize: 1.35,
+      bloomStrength: 1.55,
+      bloomRadius: 1.1,
+      bloomThreshold: 0.15,
+      primaryColor: '#00f5d4',
+      secondaryColor: '#f72585',
+      accentColor: '#a8f9ff',
+      damping: 0.952,
+      autoOrbit: true,
+    },
+  },
+  'quantum-aurora': {
+    id: 'quantum-aurora',
+    name: '量子极光',
+    subtitle: '丝绸旋度流场 · 空灵泛音漂移',
+    mood: 'ambient-drift',
+    params: {
+      particleCount: 80000,
+      turbulence: 2.2,
+      noiseScale: 0.48,
+      gravity: 0.5,
+      vortexSpin: 0.75,
+      audioReactivity: 1.35,
+      particleSize: 1.5,
+      bloomStrength: 1.35,
+      bloomRadius: 1.15,
+      bloomThreshold: 0.18,
+      primaryColor: '#38ef7d',
+      secondaryColor: '#4e54c8',
+      accentColor: '#d4ff9a',
+      damping: 0.968,
+      autoOrbit: true,
+    },
+  },
+  'supernova-forge': {
+    id: 'supernova-forge',
+    name: '超新星熔炉',
+    subtitle: '高能排斥冲击 · 烈焰星尘迸发',
+    mood: 'cyber-arp',
+    params: {
+      particleCount: 98000,
+      turbulence: 2.55,
+      noiseScale: 1.35,
+      gravity: -0.35,
+      vortexSpin: 1.75,
+      audioReactivity: 2.15,
+      particleSize: 1.55,
+      bloomStrength: 1.75,
+      bloomRadius: 1.05,
+      bloomThreshold: 0.12,
+      primaryColor: '#ff1e56',
+      secondaryColor: '#ffac41',
+      accentColor: '#ffffff',
+      damping: 0.945,
+      autoOrbit: true,
+    },
+  },
+};
+
+export const presetList = () => Object.values(PRESETS);

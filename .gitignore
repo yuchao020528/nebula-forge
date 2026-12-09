@@ -1,0 +1,11 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary logs & agent scratch files
+*.log
+.codex-*
+CODEX_SPEC.md
